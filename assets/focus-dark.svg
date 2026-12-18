@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-label="Current engineering focus across ERP and HRIS systems, backend performance, and fullstack architecture">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+      .col-1 { opacity: 0; animation: colReveal 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.06s forwards; }
+      .col-2 { opacity: 0; animation: colReveal 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.16s forwards; }
+      .col-3 { opacity: 0; animation: colReveal 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.26s forwards; }
+
+      @keyframes colReveal {
+        from { opacity: 0; transform: translateY(8px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+
+      .accent-line-1 { animation: edgePulse1 7.2s ease-in-out infinite; }
+      .accent-line-2 { animation: edgePulse2 7.2s ease-in-out infinite; }
+      .accent-line-3 { animation: edgePulse3 7.2s ease-in-out infinite; }
+
+      @keyframes edgePulse1 {
+        0%, 6%   { opacity: 0.25; }
+        16%, 30% { opacity: 1; }
+        42%, 100% { opacity: 0.25; }
+      }
+      @keyframes edgePulse2 {
+        0%, 36%  { opacity: 0.25; }
+        48%, 62% { opacity: 1; }
+        74%, 100% { opacity: 0.25; }
+      }
+      @keyframes edgePulse3 {
+        0%, 66%  { opacity: 0.25; }
+        78%, 92% { opacity: 1; }
+        100%     { opacity: 0.25; }
+      }
+
+      .border-1 { animation: cardStroke1 7.2s ease-in-out infinite; }
+      .border-2 { animation: cardStroke2 7.2s ease-in-out infinite; }
+      .border-3 { animation: cardStroke3 7.2s ease-in-out infinite; }
+
+      @keyframes cardStroke1 {
+        0%, 6%   { stroke: #30363D; }
+        16%, 30% { stroke: #00C9A7; }
+        42%, 100% { stroke: #30363D; }
+      }
+      @keyframes cardStroke2 {
+        0%, 36%  { stroke: #30363D; }
+        48%, 62% { stroke: #00C9A7; }
+        74%, 100% { stroke: #30363D; }
+      }
+      @keyframes cardStroke3 {
+        0%, 66%  { stroke: #30363D; }
+        78%, 92% { stroke: #00C9A7; }
+        100%     { stroke: #30363D; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .col-1, .col-2, .col-3 { opacity: 1; animation: none; }
+        .accent-line-1, .accent-line-2, .accent-line-3, .border-1, .border-2, .border-3 { animation: none; }
+      }
+    </style>
+
+    <clipPath id="c1Clip"><rect x="20" y="54" width="308" height="114" rx="9" /></clipPath>
+    <clipPath id="c2Clip"><rect x="342" y="54" width="256" height="114" rx="9" /></clipPath>
+    <clipPath id="c3Clip"><rect x="612" y="54" width="268" height="114" rx="9" /></clipPath>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="899" height="185" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="20" y="33" class="mono" font-size="11.5" font-weight="700" fill="#E6EDF3" letter-spacing="0.8">ENGINEERING FOCUS</text>
+  <text x="880" y="33" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">SYSTEMS · PERFORMANCE · CRAFT</text>
+
+  <!-- Column 01: Primary Building Card (Asymmetric wider) -->
+  <g class="col-1">
+    <rect class="border-1" x="20" y="54" width="308" height="114" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1.1" />
+    <g clip-path="url(#c1Clip)">
+      <rect class="accent-line-1" x="20" y="54" width="308" height="2.5" fill="#00C9A7" />
+    </g>
+    <!-- Geometric layered-cube icon -->
+    <polygon points="44,74 52,78 44,82 36,78" fill="none" stroke="#00C9A7" stroke-width="1.3" stroke-linejoin="round" />
+    <polyline points="36,83 44,87 52,83" fill="none" stroke="#00C9A7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="62" y="84" class="mono" font-size="10" font-weight="700" fill="#00C9A7" letter-spacing="0.6">01 · BUILDING</text>
+
+    <text x="36" y="110" class="sans" font-size="15" font-weight="700" fill="#F0F6FC">ERP &amp; HRIS Systems</text>
+    <text x="36" y="132" class="sans" font-size="12" fill="#C9D1D9">Attendance, payroll &amp; high-volume data</text>
+    <text x="36" y="150" class="sans" font-size="12" fill="#8B949E">SQL indexing, Redis caching &amp; queues</text>
+  </g>
+
+  <!-- Column 02: Exploring -->
+  <g class="col-2">
+    <rect class="border-2" x="342" y="54" width="256" height="114" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1.1" />
+    <g clip-path="url(#c2Clip)">
+      <rect class="accent-line-2" x="342" y="54" width="256" height="2.5" fill="#00C9A7" />
+    </g>
+    <!-- Geometric compass/orbit icon -->
+    <circle cx="364" cy="80" r="6.5" fill="none" stroke="#00C9A7" stroke-width="1.3" />
+    <circle cx="364" cy="80" r="2" fill="#00C9A7" />
+    <text x="380" y="84" class="mono" font-size="10" font-weight="700" fill="#00C9A7" letter-spacing="0.6">02 · EXPLORING</text>
+
+    <text x="358" y="110" class="sans" font-size="15" font-weight="700" fill="#F0F6FC">Architecture &amp; Go</text>
+    <text x="358" y="132" class="sans" font-size="12" fill="#C9D1D9">Clean Architecture &amp; refactoring</text>
+    <text x="358" y="150" class="sans" font-size="12" fill="#8B949E">Vue.js, TypeScript &amp; Go services</text>
+  </g>
+
+  <!-- Column 03: Ask Me About -->
+  <g class="col-3">
+    <rect class="border-3" x="612" y="54" width="268" height="114" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1.1" />
+    <g clip-path="url(#c3Clip)">
+      <rect class="accent-line-3" x="612" y="54" width="268" height="2.5" fill="#00C9A7" />
+    </g>
+    <!-- Geometric terminal prompt icon -->
+    <polyline points="630,75 635,80 630,85" fill="none" stroke="#00C9A7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="638" y1="85" x2="645" y2="85" stroke="#00C9A7" stroke-width="1.4" stroke-linecap="round" />
+    <text x="654" y="84" class="mono" font-size="10" font-weight="700" fill="#00C9A7" letter-spacing="0.6">03 · ASK ME ABOUT</text>
+
+    <text x="628" y="110" class="sans" font-size="15" font-weight="700" fill="#F0F6FC">Fullstack &amp; Tuning</text>
+    <text x="628" y="132" class="sans" font-size="12" fill="#C9D1D9">Laravel, React, React Native, Tailwind</text>
+    <text x="628" y="150" class="sans" font-size="12" fill="#8B949E">PostgreSQL, MySQL, PHPUnit &amp; Docker</text>
+  </g>
+</svg>
