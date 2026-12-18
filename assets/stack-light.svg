@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 308" width="900" height="308" role="img" aria-label="Tech stack architecture across 4 layers and 19 technologies">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+      .card-1 { opacity: 0; animation: cardIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.08s forwards; }
+      .card-2 { opacity: 0; animation: cardIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.18s forwards; }
+      .card-3 { opacity: 0; animation: cardIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.28s forwards; }
+      .card-4 { opacity: 0; animation: cardIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.38s forwards; }
+
+      @keyframes cardIn {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .scan-bar {
+        animation: scanSweep 6.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+      }
+      @keyframes scanSweep {
+        0%   { transform: translateX(-180px); opacity: 0; }
+        12%  { opacity: 1; }
+        88%  { opacity: 1; }
+        100% { transform: translateX(876px); opacity: 0; }
+      }
+
+      .box-1 { animation: moduleCycle1 6.4s ease-in-out infinite; }
+      .box-2 { animation: moduleCycle2 6.4s ease-in-out infinite; }
+      .box-3 { animation: moduleCycle3 6.4s ease-in-out infinite; }
+      .box-4 { animation: moduleCycle4 6.4s ease-in-out infinite; }
+
+      @keyframes moduleCycle1 {
+        0%, 6%   { stroke: #D0D7DE; }
+        14%, 24% { stroke: #006B5A; }
+        34%, 100% { stroke: #D0D7DE; }
+      }
+      @keyframes moduleCycle2 {
+        0%, 28%  { stroke: #D0D7DE; }
+        38%, 48% { stroke: #006B5A; }
+        58%, 100% { stroke: #D0D7DE; }
+      }
+      @keyframes moduleCycle3 {
+        0%, 52%  { stroke: #D0D7DE; }
+        62%, 72% { stroke: #006B5A; }
+        82%, 100% { stroke: #D0D7DE; }
+      }
+      @keyframes moduleCycle4 {
+        0%, 74%  { stroke: #D0D7DE; }
+        84%, 94% { stroke: #006B5A; }
+        100%     { stroke: #D0D7DE; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .card-1, .card-2, .card-3, .card-4 { opacity: 1; animation: none; }
+        .scan-bar, .box-1, .box-2, .box-3, .box-4 { animation: none; }
+      }
+    </style>
+
+    <clipPath id="railClip">
+      <rect x="24" y="48" width="852" height="4" />
+    </clipPath>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#006B5A" stop-opacity="0" />
+      <stop offset="50%" stop-color="#006B5A" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#006B5A" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="899" height="307" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+
+  <!-- Top Telemetry Header -->
+  <text x="24" y="34" class="mono" font-size="11.5" font-weight="700" fill="#1F2328" letter-spacing="0.8">ARCHITECTURE &amp; TOOLING</text>
+  <text x="876" y="34" text-anchor="end" class="mono" font-size="11" fill="#57606A">4 LAYERS · 19 TECHNOLOGIES</text>
+
+  <line x1="24" y1="50" x2="876" y2="50" stroke="#EAEEF2" stroke-width="1.5" />
+  <g clip-path="url(#railClip)">
+    <rect class="scan-bar" x="24" y="49" width="160" height="2" fill="url(#sweepGrad)" />
+  </g>
+
+  <!-- Module 01: Languages -->
+  <g class="card-1">
+    <rect class="box-1" x="24" y="66" width="336" height="114" rx="9" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1" />
+    <path d="M 46 84 L 42 88 L 46 92 M 54 84 L 58 88 L 54 92 M 51.5 82.5 L 48.5 93.5" fill="none" stroke="#006B5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="68" y="92" class="mono" font-size="10.5" font-weight="700" fill="#57606A" letter-spacing="0.6">01 · LANGUAGES</text>
+
+    <rect x="42" y="106" width="54" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="69" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">PHP</text>
+
+    <rect x="104" y="106" width="88" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="148" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">JavaScript</text>
+
+    <rect x="200" y="106" width="90" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="245" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">TypeScript</text>
+
+    <rect x="42" y="140" width="48" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="66" y="157" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">C#</text>
+  </g>
+
+  <!-- Module 02: Frontend & Mobile -->
+  <g class="card-2">
+    <rect class="box-2" x="374" y="66" width="502" height="114" rx="9" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1" />
+    <rect x="392" y="82" width="16" height="12" rx="2" fill="none" stroke="#006B5A" stroke-width="1.5" />
+    <line x1="392" y1="86" x2="408" y2="86" stroke="#006B5A" stroke-width="1.2" />
+    <text x="418" y="92" class="mono" font-size="10.5" font-weight="700" fill="#57606A" letter-spacing="0.6">02 · FRONTEND &amp; MOBILE</text>
+
+    <rect x="392" y="106" width="62" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="423" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">React</text>
+
+    <rect x="462" y="106" width="70" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="497" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Next.js</text>
+
+    <rect x="540" y="106" width="104" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="592" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">React Native</text>
+
+    <rect x="652" y="106" width="106" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="705" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Tailwind CSS</text>
+
+    <rect x="766" y="106" width="60" height="26" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="796" y="123" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Blade</text>
+
+    <rect x="392" y="140" width="138" height="26" rx="5" fill="#FFFFFF" stroke="#006B5A" stroke-opacity="0.75" stroke-width="1" />
+    <text x="461" y="157" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#1F2328">Vue.js <tspan fill="#006B5A">· learning</tspan></text>
+  </g>
+
+  <!-- Module 03: Backend & Data -->
+  <g class="card-3">
+    <rect class="box-3" x="24" y="194" width="416" height="90" rx="9" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1" />
+    <ellipse cx="50" cy="212" rx="7" ry="3" fill="none" stroke="#006B5A" stroke-width="1.4" />
+    <path d="M 43 212 L 43 221 C 43 223 57 223 57 221 L 57 212" fill="none" stroke="#006B5A" stroke-width="1.4" />
+    <text x="68" y="220" class="mono" font-size="10.5" font-weight="700" fill="#57606A" letter-spacing="0.6">03 · BACKEND &amp; DATA</text>
+
+    <rect x="42" y="236" width="72" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="78" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Laravel</text>
+
+    <rect x="122" y="236" width="74" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="159" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Node.js</text>
+
+    <rect x="204" y="236" width="76" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="242" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Express</text>
+
+    <rect x="288" y="236" width="100" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="338" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">PostgreSQL</text>
+  </g>
+
+  <!-- Module 04: Workflow & Tools -->
+  <g class="card-4">
+    <rect class="box-4" x="454" y="194" width="422" height="90" rx="9" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.1" />
+    <circle cx="475" cy="212" r="2.5" fill="none" stroke="#006B5A" stroke-width="1.4" />
+    <circle cx="485" cy="220" r="2.5" fill="none" stroke="#006B5A" stroke-width="1.4" />
+    <path d="M 477 213.5 L 483 218.5" stroke="#006B5A" stroke-width="1.4" />
+    <text x="498" y="220" class="mono" font-size="10.5" font-weight="700" fill="#57606A" letter-spacing="0.6">04 · WORKFLOW &amp; TOOLS</text>
+
+    <rect x="472" y="236" width="48" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="496" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Git</text>
+
+    <rect x="528" y="236" width="70" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="563" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Docker</text>
+
+    <rect x="606" y="236" width="80" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="646" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Postman</text>
+
+    <rect x="694" y="236" width="80" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="734" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">VS Code</text>
+
+    <rect x="782" y="236" width="64" height="28" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+    <text x="814" y="254" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#1F2328">Figma</text>
+  </g>
+</svg>
